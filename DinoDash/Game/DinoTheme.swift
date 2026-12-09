@@ -54,7 +54,7 @@ struct DinoTheme {
 
     /// Today's look, unchanged.
     static let desert = DinoTheme(
-        skyDay: RGB(0.969, 0.965, 0.953),
+        skyDay: RGB(0.953, 0.961, 0.937),
         skyDusk: RGB(0.85, 0.55, 0.45),
         skySpace: RGB(0.08, 0.07, 0.14),
         nightSky: RGB(0.08, 0.07, 0.14),
@@ -62,7 +62,7 @@ struct DinoTheme {
         hill: RGB(0.80, 0.66, 0.55, 0.5),
         dust: RGB(0.75, 0.68, 0.58, 0.5),
         pebble: RGB(0.80, 0.78, 0.74, 0.8),
-        menuBackdrop: RGB(0.973, 0.965, 0.945),
+        menuBackdrop: RGB(0.953, 0.961, 0.937),
         hillStyle: .dunes,
         groundDecor: .pebbles,
         ambient: .none,

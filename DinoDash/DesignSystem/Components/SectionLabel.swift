@@ -10,7 +10,7 @@ struct SectionLabel: View {
                 .tracking(0.6)
                 .foregroundStyle(Color.accent)
             Rectangle()
-                .fill(Color(hex: "#f0ede5"))
+                .fill(Color.chipBg)
                 .frame(maxWidth: .infinity)
                 .frame(height: 2)
         }

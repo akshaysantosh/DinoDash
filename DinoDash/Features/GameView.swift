@@ -39,9 +39,11 @@ struct GameView: View {
                 } label: {
                     Image(systemName: "arrow.up")
                         .font(.system(size: 30, weight: .heavy))
-                        .foregroundStyle(Color.bgCard)
+                        .foregroundStyle(Color.accentOn)
                         .frame(width: 84, height: 84)
-                        .background(Color.accent, in: Circle())
+                        .background(Color.accentFill, in: Circle())
+                        .overlay(Circle().stroke(Color.ink, lineWidth: 1.5))
+                        .shadow(color: Color.ink, radius: 0, x: 2, y: 2)
                 }
                 .padding(.trailing, 28)
                 .padding(.bottom, 24)
