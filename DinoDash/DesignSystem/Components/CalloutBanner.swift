@@ -26,9 +26,9 @@ struct CalloutBanner: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(background)
         .overlay(
-            RoundedRectangle(cornerRadius: 12)
+            RoundedRectangle(cornerRadius: 14)
                 .stroke(border, lineWidth: 1)
         )
-        .clipShape(RoundedRectangle(cornerRadius: 12))
+        .clipShape(RoundedRectangle(cornerRadius: 14))
     }
 }
