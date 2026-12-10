@@ -43,7 +43,7 @@ struct GameView: View {
                         .frame(width: 84, height: 84)
                         .background(Color.accentFill, in: Circle())
                         .overlay(Circle().stroke(Color.ink, lineWidth: 1.5))
-                        .shadow(color: Color.ink, radius: 0, x: 2, y: 2)
+                        .background(Circle().fill(Color.ink).offset(x: 2, y: 2))
                 }
                 .padding(.trailing, 28)
                 .padding(.bottom, 24)
